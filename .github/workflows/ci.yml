@@ -1,0 +1,10 @@
+name: sh-fvjrd01cd9
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# 4fuc-affc
+# snjn9g
