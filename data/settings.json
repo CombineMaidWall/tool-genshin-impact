@@ -1,0 +1,16 @@
+{
+  "build": "fvjr-d01cd9",
+  "stack": [
+    "java",
+    "bash",
+    "typescript"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 433,
+  "rev": "wrsw-8cd2"
+}
+# cjsrmz
